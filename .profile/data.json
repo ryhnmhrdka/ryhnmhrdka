@@ -1,8 +1,8 @@
 {
- "key": "f84ea342",
- "stars": 18,
- "contributions": 3278,
- "repos": 20,
+ "key": "47a128a1",
+ "stars": 19,
+ "contributions": 3279,
+ "repos": 21,
  "followers": 15,
  "languages": [
   [
@@ -26,12 +26,12 @@
    172298
   ],
   [
-   "HTML",
-   36953
+   "Go",
+   153681
   ],
   [
-   "JavaScript",
-   34628
+   "HTML",
+   36953
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 5,
     "today": true
    }
@@ -317,6 +317,15 @@
     "red-team",
     "remote-access"
    ]
+  },
+  {
+   "name": "fennec",
+   "url": "https://github.com/ryhnmhrdka/fennec",
+   "text": "Fennec is a command-line tool for URL scanning, web reconnaissance, and threat intelligence.",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
   },
   {
    "name": "SIC7-2025-JARVIS",
