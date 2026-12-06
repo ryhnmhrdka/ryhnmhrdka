@@ -1,7 +1,7 @@
 {
- "key": "20815f86",
- "stars": 19,
- "contributions": 3280,
+ "key": "ca4334d8",
+ "stars": 20,
+ "contributions": 3282,
  "repos": 21,
  "followers": 15,
  "languages": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 6,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 36,
+  "current": 37,
   "longest": 146
  },
  "pins": [
@@ -264,6 +264,15 @@
    ]
   },
   {
+   "name": "fennec",
+   "url": "https://github.com/ryhnmhrdka/fennec",
+   "text": "Fennec is a command-line tool for URL scanning, web reconnaissance, and threat intelligence.",
+   "fork": false,
+   "stars": 2,
+   "language": "Go",
+   "topics": []
+  },
+  {
    "name": "SWIFT",
    "url": "https://github.com/ryhnmhrdka/SWIFT",
    "text": "Passive & high-performance security intelligence platform designed for forensic-level telemetry collection and behavioral threat analysis in PHP-based web environments. providing real-time visibility into the security posture of an application without the need for background services or external dependencies.",
@@ -293,15 +302,6 @@
     "red-team",
     "remote-access"
    ]
-  },
-  {
-   "name": "fennec",
-   "url": "https://github.com/ryhnmhrdka/fennec",
-   "text": "Fennec is a command-line tool for URL scanning, web reconnaissance, and threat intelligence.",
-   "fork": false,
-   "stars": 1,
-   "language": "Go",
-   "topics": []
   },
   {
    "name": "SIC7-2025-JARVIS",
